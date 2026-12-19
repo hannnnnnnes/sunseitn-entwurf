@@ -57,8 +57,8 @@ body.on-sub { background: var(--dunkel); }
 .logo__rays { clip-path: inset(0 0 25% 0); }   /* Strahlen + Bohne: obere 70 % des Logos */
 .logo__word { clip-path: inset(75% 0 0 0); }   /* Wortmarke */
 .entry { position: absolute; top: calc(34 * var(--u)); font: 400 calc(76 * var(--u))/1 var(--serif); letter-spacing: -0.02em;
-  color: var(--creme); white-space: nowrap; transition: opacity .25s ease; }   /* Test: Creme statt Grün 80 */
-.entry:hover { opacity: .7; }
+  color: var(--gruen-80); white-space: nowrap; transition: color .25s ease; }   /* Grün 80 = Wegweiser */
+.entry:hover { color: var(--creme); }
 .entry--karte { left: calc(50% - calc(528 * var(--u))); }
 .entry--events { left: calc(50% + calc(352 * var(--u))); }
 
@@ -72,7 +72,7 @@ body.on-sub { background: var(--dunkel); }
 .hours { white-space: pre; font: 500 calc(18 * var(--u))/calc(20 * var(--u)) var(--serif); color: var(--creme); margin: calc(-4.681 * var(--u)) 0 calc(-3.619 * var(--u)); }
 .address { font: 500 calc(18 * var(--u))/calc(20 * var(--u)) var(--serif); letter-spacing: 0.06em; color: var(--creme); margin: calc(calc(24.3 * var(--u)) - calc(4.681 * var(--u))) 0 calc(-3.619 * var(--u)); }
 .route { display: inline-flex; align-items: center; gap: calc(7 * var(--u)); margin-top: calc(12.3 * var(--u));
-  font: 600 calc(15 * var(--u))/1.219 var(--sans); color: var(--creme); transition: opacity .25s ease; }   /* Test: Creme statt Grün 80 */
+  font: 600 calc(15 * var(--u))/1.219 var(--sans); color: var(--creme); transition: opacity .25s ease; }   /* kleiner Link: Creme + Pfeil */
 .route img { width: calc(9.834 * var(--u)); height: calc(9.834 * var(--u)); }
 .route:hover { opacity: .7; }
 .footer { flex: none; text-align: center; white-space: pre; font: 600 calc(12 * var(--u))/1.219 var(--sans); color: var(--gruen-80); }
@@ -90,8 +90,8 @@ body.on-sub { background: var(--dunkel); }
 .label { font: 600 calc(13 * var(--u))/1.219 var(--sans); margin-top: calc(8.95 * var(--u)); }
 
 .cats { margin-top: calc(39.15 * var(--u)); }
-.cats a { display: block; width: max-content; margin: 0 auto calc(22 * var(--u)); font: 400 calc(76 * var(--u))/1 var(--serif); letter-spacing: -0.02em; transition: opacity .2s ease; }
-.cats a:hover { opacity: .65; }
+.cats a { display: block; width: max-content; margin: 0 auto calc(22 * var(--u)); font: 400 calc(76 * var(--u))/1 var(--serif); letter-spacing: -0.02em; color: var(--gruen-80); transition: color .25s ease; }   /* Grün 80 = Wegweiser */
+.cats a:hover { color: var(--creme); }
 
 .pt-mark   { padding-top: calc(141 * var(--u)); }
 .pt-mark-s { padding-top: calc(158 * var(--u)); }
@@ -172,8 +172,8 @@ body.on-sub { background: var(--dunkel); }
 @media (hover: none) {
   .ticker:hover { text-decoration: none; }
   .footer a:hover { color: inherit; }
-  .entry:hover, .route:hover { opacity: 1; }
-  .cats a:hover { opacity: 1; }
+  .route:hover { opacity: 1; }
+  .entry:hover, .cats a:hover { color: var(--gruen-80); }
 }
 </style>
 </head>
