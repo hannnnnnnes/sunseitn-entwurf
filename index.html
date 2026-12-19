@@ -27,7 +27,7 @@
   --serif: "EB Garamond", Georgia, serif;
   --sans: "Montserrat", system-ui, sans-serif;
 }
-@supports (height: 100dvh) { :root { --u: min(calc(100vw / 1440), calc(100dvh / 900)); } }
+@supports (height: 100svh) { :root { --u: min(calc(100vw / 1440), calc(100svh / 900)); } }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
@@ -111,7 +111,7 @@ body.on-sub { background: var(--gruen-80); }
 /* ---------- MOBILE ---------- */
 @media (max-width: 767px), (orientation: portrait) and (max-width: 1100px) {
   :root { --u: min(calc(100vw / 390), calc(100vh / 750), 1.6px); --v: min(var(--u), calc(100vh / 844)); }
-  @supports (height: 100dvh) { :root { --u: min(calc(100vw / 390), calc(100dvh / 750), 1.6px); --v: min(var(--u), calc(100dvh / 844)); } }
+  @supports (height: 100svh) { :root { --u: min(calc(100vw / 390), calc(100svh / 750), 1.6px); --v: min(var(--u), calc(100svh / 844)); } }
 
   /* Startseite: zwei gleich hohe Hälften, das Fotoband sitzt genau in der Mitte */
   #home.is-active { display: grid; grid-template-rows: 1fr auto 1fr; position: fixed; inset: 0; height: auto; overflow: hidden;
