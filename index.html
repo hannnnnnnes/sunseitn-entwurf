@@ -20,8 +20,6 @@
   --gruen-80: #808560;
   --creme: #F3EEE3;
   --dunkel: #2B2D1A;
-  --weiss-text: #FFFFFF;   /* wie in Figma (Events) */
-  --grau-text: #F0F0F0;    /* wie in Figma (Events) */
   --u: min(calc(100vw / 1440), calc(100vh / 900));
   --v: var(--u);
   --serif: "EB Garamond", Georgia, serif;
@@ -41,7 +39,7 @@ img { display: block; }
 .view { display: none; min-height: 100vh; min-height: 100dvh; }
 .view.is-active { display: block; animation: fade .35s ease; }
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-body.on-sub { background: var(--gruen-80); }
+body.on-sub { background: var(--dunkel); }
 
 /* ---------- STARTSEITE ---------- */
 #home.is-active { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; }
@@ -81,7 +79,7 @@ body.on-sub { background: var(--gruen-80); }
 .footer a:hover { color: var(--creme); }
 
 /* ---------- UNTERSEITEN (Desktop) ---------- */
-.sub { background: var(--gruen-80); color: var(--creme); text-align: center; padding-bottom: calc(120 * var(--u)); }
+.sub { background: var(--dunkel); color: var(--creme); text-align: center; padding-bottom: calc(120 * var(--u)); }
 .back { position: fixed; z-index: 5; left: calc(27.3 * var(--u)); top: calc(26 * var(--u)); display: flex; align-items: center; gap: calc(13 * var(--u));
   font: 600 calc(13 * var(--u))/1.219 var(--sans); color: var(--creme); }
 .back__arrow { width: calc(14.658 * var(--u)); height: calc(14.658 * var(--u)); display: flex; align-items: center; justify-content: center; }
@@ -106,9 +104,9 @@ body.on-sub { background: var(--gruen-80); }
 
 .events { margin-top: calc(58.15 * var(--u)); }
 .event + .event { margin-top: calc(64 * var(--u)); }
-.event__date { font: 600 calc(12 * var(--u))/1.219 var(--sans); color: var(--weiss-text); }
-.event__title { font: 400 calc(30 * var(--u))/1.305 var(--serif); color: var(--weiss-text); margin-top: calc(4.4 * var(--u)); }
-.event__desc { font: 400 calc(15 * var(--u))/1.219 var(--sans); color: var(--grau-text); max-width: calc(430 * var(--u)); margin: calc(3.85 * var(--u)) auto 0; }
+.event__date { font: 600 calc(12 * var(--u))/1.219 var(--sans); color: var(--creme); }
+.event__title { font: 400 calc(30 * var(--u))/1.305 var(--serif); color: var(--creme); margin-top: calc(4.4 * var(--u)); }
+.event__desc { font: 400 calc(15 * var(--u))/1.219 var(--sans); color: var(--creme); max-width: calc(430 * var(--u)); margin: calc(3.85 * var(--u)) auto 0; }
 .fade { display: none; }
 
 /* ---------- MOBILE ---------- */
@@ -145,7 +143,7 @@ body.on-sub { background: var(--gruen-80); }
   .back__arrow img { width: calc(9.956 * var(--u)); height: calc(9.956 * var(--u)); }
   .back:hover { opacity: 1; }
   .fade { display: block; position: fixed; z-index: 4; left: 0; right: 0; bottom: 0; height: calc(calc(246 * var(--u)) + env(safe-area-inset-bottom, 0px)); pointer-events: none;
-    background: linear-gradient(to bottom, rgba(128,133,96,0) 0, var(--gruen-80) calc(calc(111 * var(--u))), var(--gruen-80) 100%);
+    background: linear-gradient(to bottom, rgba(43,45,26,0) 0, var(--dunkel) calc(calc(111 * var(--u))), var(--dunkel) 100%);
     opacity: 0; transition: opacity .25s ease; }
   .fade.is-on { opacity: 1; }
   /* Bildmarke liegt exakt auf den Strahlen des Startseiten-Logos (Position per Skript gemessen) */
@@ -157,7 +155,7 @@ body.on-sub { background: var(--gruen-80); }
   #home.is-active .ticker, #home.is-active .entry, #home.is-active .band, #home.is-active .info, #home.is-active .footer, #home.is-active .logo__word,
   .sub.is-active .back, .sub.is-active .pt-mark > :not(.mark-link) { animation: fade .35s ease; }
   .fade--top { top: 0; bottom: auto; height: calc(var(--mk-top, calc(71 * var(--v))) + var(--mk-h, calc(60.54 * var(--u))) + calc(24 * var(--u)) + calc(111 * var(--u)));
-    background: linear-gradient(to top, rgba(128,133,96,0) 0, var(--gruen-80) calc(calc(111 * var(--u))), var(--gruen-80) 100%); }
+    background: linear-gradient(to top, rgba(43,45,26,0) 0, var(--dunkel) calc(calc(111 * var(--u))), var(--dunkel) 100%); }
   .mark, .mark--s { width: var(--mk-w, calc(118 * var(--u))); height: var(--mk-h, calc(60.54 * var(--u))); }
   .label { display: none; }
   .cats { margin-top: calc(170.8 * var(--v)); }
