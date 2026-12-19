@@ -57,8 +57,8 @@ body.on-sub { background: var(--dunkel); }
 .logo__rays { clip-path: inset(0 0 25% 0); }   /* Strahlen + Bohne: obere 70 % des Logos */
 .logo__word { clip-path: inset(75% 0 0 0); }   /* Wortmarke */
 .entry { position: absolute; top: calc(34 * var(--u)); font: 400 calc(76 * var(--u))/1 var(--serif); letter-spacing: -0.02em;
-  color: var(--gruen-80); white-space: nowrap; transition: color .25s ease; }
-.entry:hover { color: var(--creme); }
+  color: var(--creme); white-space: nowrap; transition: opacity .25s ease; }   /* Test: Creme statt Grün 80 */
+.entry:hover { opacity: .7; }
 .entry--karte { left: calc(50% - calc(528 * var(--u))); }
 .entry--events { left: calc(50% + calc(352 * var(--u))); }
 
@@ -72,9 +72,9 @@ body.on-sub { background: var(--dunkel); }
 .hours { white-space: pre; font: 500 calc(18 * var(--u))/calc(20 * var(--u)) var(--serif); color: var(--creme); margin: calc(-4.681 * var(--u)) 0 calc(-3.619 * var(--u)); }
 .address { font: 500 calc(18 * var(--u))/calc(20 * var(--u)) var(--serif); letter-spacing: 0.06em; color: var(--creme); margin: calc(calc(24.3 * var(--u)) - calc(4.681 * var(--u))) 0 calc(-3.619 * var(--u)); }
 .route { display: inline-flex; align-items: center; gap: calc(7 * var(--u)); margin-top: calc(12.3 * var(--u));
-  font: 600 calc(15 * var(--u))/1.219 var(--sans); color: var(--gruen-80); transition: color .25s ease; }
+  font: 600 calc(15 * var(--u))/1.219 var(--sans); color: var(--creme); transition: opacity .25s ease; }   /* Test: Creme statt Grün 80 */
 .route img { width: calc(9.834 * var(--u)); height: calc(9.834 * var(--u)); }
-.route:hover { color: var(--creme); }
+.route:hover { opacity: .7; }
 .footer { flex: none; text-align: center; white-space: pre; font: 600 calc(12 * var(--u))/1.219 var(--sans); color: var(--gruen-80); }
 .footer a:hover { color: var(--creme); }
 
@@ -117,7 +117,8 @@ body.on-sub { background: var(--dunkel); }
   /* Startseite: zwei gleich hohe Hälften, das Fotoband sitzt genau in der Mitte */
   #home.is-active, #home.measure { display: grid; grid-template-rows: 1fr auto 1fr; position: fixed; inset: 0; height: auto; overflow: hidden;
     touch-action: manipulation; overscroll-behavior: none; }
-  html.on-home, html.on-home body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+  html.on-home, html.on-home body, html.on-karte, html.on-karte body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+  #karte.is-active { position: fixed; inset: 0; overflow: hidden; touch-action: manipulation; overscroll-behavior: none; }
   .half { display: flex; flex-direction: column; }
   .ticker { height: calc(28 * var(--u)); font-size: calc(12 * var(--u)); }
   .gap { flex: var(--gm, 0) 1 0; min-height: calc(10 * var(--u)); }
@@ -170,8 +171,8 @@ body.on-sub { background: var(--dunkel); }
 }
 @media (hover: none) {
   .ticker:hover { text-decoration: none; }
-  .entry:hover, .route:hover, .footer a:hover { color: inherit; }
-  .entry:hover, .route:hover { color: var(--gruen-80); }
+  .footer a:hover { color: inherit; }
+  .entry:hover, .route:hover { opacity: 1; }
   .cats a:hover { opacity: 1; }
 }
 </style>
@@ -199,7 +200,7 @@ body.on-sub { background: var(--dunkel); }
     <div class="info">
       <p class="hours caps">Mo–Fr  9:00 – 19:00<br>Sa  10:00 – 24:00<br>So  11:00 – 20:00</p>
       <p class="address">Seestraße 24, Rottach-Egern</p>
-      <a class="route" href="https://www.google.com/maps/search/?api=1&amp;query=Seestra%C3%9Fe%2024%2C%2083700%20Rottach-Egern" target="_blank" rel="noopener">Route planen<img src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjkuODM0MiIgaGVpZ2h0PSI5LjgzNDE4IiB2aWV3Qm94PSIwIDAgOS44MzQyIDkuODM0MTgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGlkPSJHcm91cCAxNTUzMCI+CjxwYXRoIGlkPSJWZWN0b3IiIGQ9Ik0yLjY0NTg4IDAuNzU5NzRIOS4wNzQ0NlY3LjE4ODMxIiBzdHJva2Utd2lkdGg9IjEuNTE5NDgiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iIzgwODU2MCIvPgo8cGF0aCBpZD0iVmVjdG9yXzIiIGQ9Ik0xLjA3NDQzIDguNzU5NzRMOC4wNzQ0NCAxLjc1OTc0IiBzdHJva2Utd2lkdGg9IjEuNTE5NDgiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iIzgwODU2MCIvPgo8L2c+Cjwvc3ZnPgo=" alt=""></a>
+      <a class="route" href="https://www.google.com/maps/search/?api=1&amp;query=Seestra%C3%9Fe%2024%2C%2083700%20Rottach-Egern" target="_blank" rel="noopener">Route planen<img src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjkuODM0MiIgaGVpZ2h0PSI5LjgzNDE4IiB2aWV3Qm94PSIwIDAgOS44MzQyIDkuODM0MTgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGlkPSJHcm91cCAxNTUzMCI+CjxwYXRoIGlkPSJWZWN0b3IiIGQ9Ik0yLjY0NTg4IDAuNzU5NzRIOS4wNzQ0NlY3LjE4ODMxIiBzdHJva2Utd2lkdGg9IjEuNTE5NDgiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iI0YzRUVFMyIvPgo8cGF0aCBpZD0iVmVjdG9yXzIiIGQ9Ik0xLjA3NDQzIDguNzU5NzRMOC4wNzQ0NCAxLjc1OTc0IiBzdHJva2Utd2lkdGg9IjEuNTE5NDgiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iI0YzRUVFMyIvPgo8L2c+Cjwvc3ZnPgo=" alt=""></a>
     </div>
     <div class="gap" style="--gd:96.7; --gm:1"></div>
     <p class="footer caps"><a href="https://www.instagram.com/sunseitn.cafe.tegernsee/" target="_blank" rel="noopener">Instagram</a>      <span>Kontakt</span>      <span>Impressum</span>      <span>Datenschutz</span></p>
@@ -311,6 +312,7 @@ function route() {
   document.querySelectorAll(".view").forEach(v => v.classList.toggle("is-active", v.id === id));
   document.body.classList.toggle("on-sub", id !== "home");
   document.documentElement.classList.toggle("on-home", id === "home");
+  document.documentElement.classList.toggle("on-karte", id === "karte");
   window.scrollTo(0, 0);
   updateFade();
 }
