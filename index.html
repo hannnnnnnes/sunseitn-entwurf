@@ -72,8 +72,8 @@ body.on-sub { background: var(--dunkel); }
 .hours { white-space: pre; font: 500 calc(18 * var(--u))/calc(20 * var(--u)) var(--serif); color: var(--creme); margin: calc(-4.681 * var(--u)) 0 calc(-3.619 * var(--u)); }
 .address { font: 500 calc(18 * var(--u))/calc(20 * var(--u)) var(--serif); letter-spacing: 0.06em; color: var(--creme); margin: calc(calc(24.3 * var(--u)) - calc(4.681 * var(--u))) 0 calc(-3.619 * var(--u)); }
 .route { display: inline-flex; align-items: center; gap: calc(7 * var(--u)); margin-top: calc(12.3 * var(--u));
-  font: 600 calc(15 * var(--u))/1.219 var(--sans); color: var(--creme); transition: opacity .25s ease; }   /* kleiner Link: Creme + Pfeil */
-.route img { width: calc(9.834 * var(--u)); height: calc(9.834 * var(--u)); }
+  font: 600 calc(13 * var(--u))/1.219 var(--sans); color: var(--creme); transition: opacity .25s ease; }   /* kleiner Link wie „← Home“: Caps, Creme, Pfeil */
+.route img { width: calc(9.834 * var(--u)); height: calc(9.834 * var(--u)); margin-top: calc(-1 * var(--u)); }
 .route:hover { opacity: .7; }
 .footer { flex: none; text-align: center; white-space: pre; font: 600 calc(12 * var(--u))/1.219 var(--sans); color: var(--gruen-80); }
 .footer a:hover { color: var(--creme); }
@@ -134,8 +134,8 @@ body.on-sub { background: var(--dunkel); }
   .band__track img { margin-right: calc(11 * var(--u)); }
   .hours { font-size: calc(14 * var(--u)); line-height: calc(18 * var(--u)); margin: calc(-4.863 * var(--u)) 0 calc(-4.037 * var(--u)); }
   .address { font-size: calc(14 * var(--u)); line-height: calc(18 * var(--u)); margin: calc(calc(20 * var(--u)) - calc(4.863 * var(--u))) 0 calc(-4.037 * var(--u)); }
-  .route { font-size: calc(12 * var(--u)); gap: calc(5 * var(--u)); margin-top: calc(12 * var(--u)); }
-  .route img { width: calc(7.1 * var(--u)); height: calc(7.1 * var(--u)); }
+  .route { font-size: calc(13 * var(--u)); gap: calc(6 * var(--u)); margin-top: calc(12 * var(--u)); }
+  .route img { width: calc(8 * var(--u)); height: calc(8 * var(--u)); }
   .footer { font-size: calc(10 * var(--u)); }
 
   .sub { padding-bottom: calc(150 * var(--u)); }
@@ -200,7 +200,7 @@ body.on-sub { background: var(--dunkel); }
     <div class="info">
       <p class="hours caps">Mo–Fr  9:00 – 19:00<br>Sa  10:00 – 24:00<br>So  11:00 – 20:00</p>
       <p class="address">Seestraße 24, Rottach-Egern</p>
-      <a class="route" href="https://www.google.com/maps/search/?api=1&amp;query=Seestra%C3%9Fe%2024%2C%2083700%20Rottach-Egern" target="_blank" rel="noopener">Route planen<img src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjkuODM0MiIgaGVpZ2h0PSI5LjgzNDE4IiB2aWV3Qm94PSIwIDAgOS44MzQyIDkuODM0MTgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGlkPSJHcm91cCAxNTUzMCI+CjxwYXRoIGlkPSJWZWN0b3IiIGQ9Ik0yLjY0NTg4IDAuNzU5NzRIOS4wNzQ0NlY3LjE4ODMxIiBzdHJva2Utd2lkdGg9IjEuNTE5NDgiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iI0YzRUVFMyIvPgo8cGF0aCBpZD0iVmVjdG9yXzIiIGQ9Ik0xLjA3NDQzIDguNzU5NzRMOC4wNzQ0NCAxLjc1OTc0IiBzdHJva2Utd2lkdGg9IjEuNTE5NDgiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iI0YzRUVFMyIvPgo8L2c+Cjwvc3ZnPgo=" alt=""></a>
+      <a class="route caps" href="https://www.google.com/maps/search/?api=1&amp;query=Seestra%C3%9Fe%2024%2C%2083700%20Rottach-Egern" target="_blank" rel="noopener">Route<img src="data:image/svg+xml;base64,PHN2ZyBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiBvdmVyZmxvdz0idmlzaWJsZSIgc3R5bGU9ImRpc3BsYXk6IGJsb2NrOyIgd2lkdGg9IjkuODM0MiIgaGVpZ2h0PSI5LjgzNDE4IiB2aWV3Qm94PSIwIDAgOS44MzQyIDkuODM0MTgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGlkPSJHcm91cCAxNTUzMCI+CjxwYXRoIGlkPSJWZWN0b3IiIGQ9Ik0yLjY0NTg4IDAuNzU5NzRIOS4wNzQ0NlY3LjE4ODMxIiBzdHJva2Utd2lkdGg9IjEuNTE5NDgiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iI0YzRUVFMyIvPgo8cGF0aCBpZD0iVmVjdG9yXzIiIGQ9Ik0xLjA3NDQzIDguNzU5NzRMOC4wNzQ0NCAxLjc1OTc0IiBzdHJva2Utd2lkdGg9IjEuNTE5NDgiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0iI0YzRUVFMyIvPgo8L2c+Cjwvc3ZnPgo=" alt=""></a>
     </div>
     <div class="gap" style="--gd:96.7; --gm:1"></div>
     <p class="footer caps"><a href="https://www.instagram.com/sunseitn.cafe.tegernsee/" target="_blank" rel="noopener">Instagram</a>      <span>Kontakt</span>      <span>Impressum</span>      <span>Datenschutz</span></p>
